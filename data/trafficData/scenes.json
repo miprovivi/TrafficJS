@@ -8,7 +8,8 @@
         "Delai": "Random",
         "DelaiTime": [100, 3000],
         "SpeedMultiplier": 1,
-        "width": "FULL"
+        "width": "FULL",
+        "Catenary": true
         
       }
     ]
